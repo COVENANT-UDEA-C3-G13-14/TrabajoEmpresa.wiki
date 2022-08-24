@@ -1,4 +1,4 @@
-Realizar asignación de tareas para la semana Sprint 2
+Realizar asignación de tareas para la semana del 23 al 29 Sprint 2 
 1. Administrador de base de datos y analista
 Realizar diagramas para realizar tablas en la base de datos y crear el modelo (se deben apoyar el uno con el otro con el fin de concretar el orden de las tablas)
 2. Desarrollador 
