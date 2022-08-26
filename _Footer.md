@@ -1,0 +1,1 @@
+se asignan labores a el product owner y al analista para desarrollar las clases del sprint 2 con le fin de poder terminar el sprint y hacer la documentacion requerida 
